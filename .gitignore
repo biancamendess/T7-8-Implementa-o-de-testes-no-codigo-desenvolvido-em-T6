@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
